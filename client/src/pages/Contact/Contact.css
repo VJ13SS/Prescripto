@@ -1,0 +1,77 @@
+.contact {
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.contact h2 {
+  color: gray;
+}
+
+.contact h2 span {
+  color: black;
+}
+
+.contact-details {
+  display: flex;
+
+  gap: 40px;
+  min-height: 60vh;
+}
+
+.contact-details img {
+  width: 450px;
+  height: 450px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.contact-info h3 {
+  color: rgb(76, 74, 74);
+}
+
+.contact-info p {
+  color: gray;
+}
+
+.contact-info button {
+  max-width: 150px;
+  background-color: white;
+  border: 1px solid gray;
+  transition: all 0.5s ease;
+  padding: 10px;
+}
+
+.contact-info button:hover {
+  transform: scale(1.2);
+}
+
+@media (max-width: 450px) {
+  
+  .contact-details img {
+    width: 300px;
+    height: 300px;
+  }
+
+  
+}
+
+@media (max-width: 1500px) {
+    .contact-details {
+    flex-direction: column;
+  }
+  .contact-details img {
+    width: 350px;
+    height: 350px;
+  }
+  .contact-info {
+    gap: 15px;
+  }
+}

@@ -1,0 +1,23 @@
+.speciality-menu{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.specilality-types{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    
+}
+.speciality{
+transition: all 0.3s ease;
+}
+.speciality:hover{
+    
+    transform: translateY(-10px);
+}
+
+.specilality-types img{
+    transform: scale(0.8);
+}

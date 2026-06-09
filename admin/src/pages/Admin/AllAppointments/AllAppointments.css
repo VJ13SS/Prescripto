@@ -1,0 +1,81 @@
+.all-appointments{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 80%;
+}
+
+.all-appointments-container{
+    background-color: white;
+    height: 90vh;
+    overflow: scroll;
+    border: 1px solid gray;
+    width: 95%;
+}
+.all-appointments-header{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr 3fr 3.5fr 1fr 1fr;
+    border-bottom: 1px solid gray;
+    padding: 10px;
+}
+
+.all-appointments-header p{
+    font-weight: bold;
+}
+
+.appointment{
+    padding: 10px;
+    border-bottom: 1px solid gray;
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr 3fr 3fr 1fr 1fr;
+    align-items: center;
+}
+
+.cancelled-appointment{
+    color: red;
+}
+
+.completed-appointment{
+    color: rgb(30, 255, 0);
+}
+
+.appointment img{
+    width: 30px;
+    border-radius: 100%;
+    cursor: pointer;
+}
+
+.appointment-user-details,.appointment-doctor-details{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+@media(max-width:900px){
+
+    .appointment-indx{
+        display: none;
+    }
+
+    .all-appointments-header,.appointment{
+         grid-template-columns: 3fr 3fr 3fr 3fr;
+         gap: 5px;
+    }
+}
+
+@media(max-width:500px){
+
+    .appointment-indx{
+        display: none;
+    }
+
+    .all-appointments-header,.appointment{
+         grid-template-columns: 3fr 3fr 3fr;
+         gap: 15px;
+    }
+
+    .appointment-user-details,.appointment-doctor-details{
+        flex-direction: column;
+    }
+}

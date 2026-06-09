@@ -1,0 +1,80 @@
+.add-doctor{
+    width: 100%;
+    padding: 15px;
+}
+
+.add-doctor .title{
+    color: black;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.add-doctor .form-data{
+    background-color: white;
+    padding: 20px;
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.add-doctor .doctor-image-upload{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: gray;
+}
+
+.add-doctor .doctor-image-upload img{
+    width: 70px;
+}
+
+.add-doctor .doctor-details-section{
+    display: flex;
+    gap: 20px;
+}
+
+.add-doctor .doctor-details{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.add-doctor .doctor-detail input,.add-doctor .doctor-detail select{
+    width: 350px;
+    height: 30px;
+    margin-block: 5px;
+    padding-left: 3px;
+}
+
+.add-doctor .about-doctor textarea{
+    width: 70%;
+    resize: none;
+    margin-block: 5px;
+    margin-left: 3px;
+    padding:5px ;
+}
+
+.add-doctor button{
+    width: 250px;
+    height: 40px;
+    border: 1px solid gray;
+    border-radius: 20px;
+    background-color: rgb(98, 98, 248);
+    color: white;
+}
+
+@media(max-width:1000px){
+    .add-doctor .doctor-details-section{
+    flex-direction: column;
+}
+
+.add-doctor .about-doctor textarea{
+    width: 100%;
+}
+
+.add-doctor .doctor-detail input,.add-doctor .doctor-detail select{
+   width:80%;
+}
+}

@@ -1,0 +1,93 @@
+.doctor-profile-container{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.doctor-profile-container input{
+    padding: 3px;
+}
+
+.doctor-profile-image{
+    background-color: rgb(43, 43, 241);
+    width: 250px;
+    display: flex;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+.doctor-profile-image img{
+    width: 250px;
+}
+
+.doctor-profile-details{
+    background-color: white;
+    padding: 25px;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.doctor-profile-name{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.doctor-profile-degree{
+    display: flex;
+    gap: 10px;
+}
+
+.doctor-profile-degree button{
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 3px;
+}
+
+.doctor-profile-about span{
+    font-weight: bold;
+}
+
+.doctor-profile-about{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.doctor-profile-fees span,.doctor-profile-address span{
+    font-weight: bold;
+}
+
+.doctor-profile-address{
+    display: flex;
+    gap: 10px;
+}
+
+.doctor-profile-address-lines{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.doctor-profile-availability{
+    display: flex;
+    gap: 3px;
+}
+
+.doctor-profile-button{
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 15px;
+    width: 100px;
+    padding: 5px;
+    cursor: pointer;
+    transition: all 0.7s ease;
+}
+
+.doctor-profile-button:hover{
+    background-color: rgb(22, 22, 192);
+    color: white;
+}

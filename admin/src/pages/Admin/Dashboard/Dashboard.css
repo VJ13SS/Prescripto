@@ -1,0 +1,72 @@
+.dashboard{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 60%;
+}
+
+.dashboard-header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+.dashboard-header-item{
+    background-color: white;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    min-width: 200px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.dashboard-header-item:hover{
+    transform: scale(1.3);
+}
+
+.dashboard-bookings-container{
+    padding: 10px;
+    background-color: white;
+}
+
+.dashboard-bookings-header{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid gray;
+    padding: 20px;
+}
+
+.dashboard-booking{
+    display: flex;
+    justify-content: space-between;
+    margin-block: 20px;
+}
+
+.dashboard-booking-doctor img{
+    width: 40px;
+    border-radius: 100%;
+}
+
+.dashboard-booking-doctor{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 15px;
+}
+
+.cancelled-appointment{
+    color: red;
+}
+
+.completed-appointment{
+    color: rgb(30, 255, 0);
+}

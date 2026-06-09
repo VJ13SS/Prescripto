@@ -1,0 +1,67 @@
+.MyProfile-container {
+  width: 80%;
+  gap: 15px;
+}
+
+.MyProfile {
+ max-width: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.MyProfile input{
+    height: 30px;
+    border: none;
+    border-bottom: 1px solid gray;
+    outline: none;
+}
+
+.MyProfile p {
+  color: rgb(62, 61, 61);
+  font-weight: 500;
+  margin-block: 7px;
+}
+
+.MyProfile hr {
+  background-color: gray;
+}
+
+.MyProfile img {
+  width: 125px;
+}
+
+.my-profile-contact-info,
+.my-profile-basic-info {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+}
+
+.MyProfile button{
+    margin-top: 5px;
+    width: 200px;
+    height: 40px;
+    background-color:white;
+    font-size: 16px;
+    border: 1px solid gray;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.MyProfile button:hover{
+     background-color: #2338f5;
+     color: white;
+}
+
+@media(max-width:500px){
+  .MyProfile{
+    max-width: 80%;
+  }
+  .my-profile-contact-info,
+.my-profile-basic-info {
+  display: grid;
+  grid-template-columns: 3fr 5fr;
+  
+}
+}

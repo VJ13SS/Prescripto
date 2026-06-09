@@ -1,0 +1,45 @@
+.doctors-list{
+    padding: 15px;
+}
+
+.doctors-list .title{
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.doctors-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    height: 90vh;
+    overflow: scroll;
+}
+
+.doctors-container .doctor-card{
+    background-color: rgb(238, 244, 249);
+    border: 1px solid gray;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.doctors-container .doctor-card:hover{
+    background-color: rgb(59, 89, 255);
+}
+
+.doctor-card img{
+    width: 200px;
+}
+
+.doctor-card .doctor-details{
+    background-color: white;
+    padding: 10px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}

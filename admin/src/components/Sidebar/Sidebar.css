@@ -1,0 +1,41 @@
+.sidebar{
+    min-height: 90vh;
+    width: 20vw;
+    background-color: white;
+}
+
+.sidebar ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar-icon{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 40px;
+    padding: 10px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.sidebar-icon-active{
+    background-color: rgb(234, 239, 251);
+    border-right: 5px solid blue;
+}
+
+@media(max-width:700px){
+    .sidebar-icon{
+        flex-direction: column;
+    }
+    .sidebar ul{
+        gap: 30px;
+    }
+}
+
+@media(max-width:500px){
+    .sidebar-icon p{
+        display: none;
+    }
+}

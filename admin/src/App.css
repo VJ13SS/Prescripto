@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.app{
+  width: 100vw;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar{
+  display: none;
+}
+
+.app-content{
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  background-color: rgb(243, 243, 250);
+}
+
+/*
+Name :  Prescripto
+MERN Stack project
+
+Doctor appointment system where users could search for doctors to book an appointment
+user can log in ,search for doctors,book appointments,view appointments,view-edit profile
+admin panel for admin to log in ,add doctor,view all appointments,change doctor availability doctors,view all doctors,dashboard provided
+doctors can log in ,accept or cancel the appointment,dashboard to show the total earnings,appointments,patients
+*/

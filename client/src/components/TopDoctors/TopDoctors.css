@@ -1,0 +1,50 @@
+.top-doctors,.doctors{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.top-doctors{
+    gap: 10px;
+    text-align: center;
+}
+
+.doctors{
+    margin-top: 40px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    
+}
+
+.doctor{
+    border: 1px solid gray;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    background-color: rgb(235, 237, 240);
+    padding: 5px;
+}
+
+.doctor:hover{
+    transform: translateY(-10px);
+}
+
+.doctor img{
+    height: 220px;
+}
+
+.doctor-details{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 5px;
+}
+
+.top-doctors button{
+    margin-top: 50px;
+    background-color: white;
+    padding: 10px 25px;
+    border: 1px solid gray;
+}

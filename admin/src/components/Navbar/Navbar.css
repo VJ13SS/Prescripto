@@ -1,0 +1,53 @@
+nav{
+    display: flex;
+    justify-content:space-between ;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+nav .nav-left{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-left img{
+    width: 200px;
+}
+
+.nav-left p{
+    border: 2px solid gray;
+    padding: 5px;
+    border-radius: 15px;
+}
+
+nav button{
+    background-color: rgb(69, 69, 242);
+    width: 100px;
+    height: 40px;
+    border: 1px solid white;
+    color: white;
+    border-radius: 30px;
+}
+
+@media(max-width:500px) {
+    .nav-left img{
+    width: 170px;
+}
+
+.nav-left p{
+    font-size: 15px;
+}
+
+nav .nav-left{
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+}
+
+@media(max-width:400px) {
+    
+
+}

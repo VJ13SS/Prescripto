@@ -1,0 +1,95 @@
+.MyAppointments{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    min-height: 60vh;
+    gap: 10px;
+    
+}
+
+.my-appointments-container{
+    width: 100%;
+}
+
+.my-appointment{
+    display: grid;
+  grid-template-columns: 1fr 3fr 2fr;
+  gap: 5px;
+  margin-bottom: 20px;
+    border-bottom: 1px solid gray;
+    padding: 5px;
+}
+
+.my-appointment-doctor-img{
+    background-color: rgb(191, 176, 201);
+    width: 150px;
+}
+.my-appointment img{
+    width: 100%;
+}
+
+.my-appointment-buttons{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.my-appointment-buttons button{
+    width: 170px;
+    height: 35px;
+    border-radius: 5px;
+    border: 1px solid white;
+    transition: all 0.5s ease;
+    cursor: pointer;
+    
+}
+
+.pay,.cancel{
+    color: black;
+    background-color: white;
+}
+.cancelled-appointment{
+    color: red;
+    background-color: white;
+    font-weight: bold;
+}
+
+.paid{
+    color: rgb(76, 104, 245);
+    background-color: #dae5f3;
+    font-weight: bold;
+}
+
+.completed{
+    background-color: rgb(255, 255, 255);
+    color: green;
+    font-weight: bold;
+}
+
+.pay:hover{
+    background-color: #1bb426;
+    color: white;
+}
+
+
+
+.cancel:hover{
+    background-color: red;
+    color: white;
+}
+
+.my-appointment-info{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+@media(max-width:500px){
+    .my-appointment{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+}
